@@ -1,0 +1,117 @@
+body {
+    font-family: "Inter", sans-serif;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(205, 205, 205);
+}
+
+.container {
+    border: 1px solid #D1D5DB;
+    border-radius: 15px;
+    background-color: white;
+}
+
+header {
+    display: flex;
+    padding: 10px;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+select {
+    width: 80%;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+}
+
+input {
+    height: 40px;
+    width: 60px;
+    background-color: #E5E5E5;
+    border: 1px solid #D1D5DB;
+}
+
+button {
+    border: 1px solid #D1D5DB;
+    border-radius: 4px;
+    background-color: white;
+}
+
+select:hover, input:hover, button:hover {
+    cursor: pointer;
+    filter: brightness(90%);
+}
+
+.color-scheme {
+    display: grid;
+    grid-template-columns: repeat(5, 100px); 
+}
+
+.color-names {
+    display: grid;
+    grid-template-columns: repeat(5, 100px); 
+}
+
+.color-name {
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+}
+
+.color {
+    height: 400px;
+    transition: 0.3s all ease;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+.one {
+    background-color: red;
+}
+.two {
+    background-color: orange;
+}
+.three {
+    background-color: yellow;
+}
+.four {
+    background-color: green;
+}
+.five {
+    background-color: blue;
+}
+
+
+@media (max-width: 600px) {
+    .color-scheme {
+        grid-template-columns: repeat(5, 80px); 
+    }
+
+    .color-names {
+        grid-template-columns: repeat(5, 80px); 
+    }
+}
+
+@media (max-width: 490px) {
+    .color-scheme {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 80px);
+        padding-bottom: 20px;
+    }
+
+    .color {
+        height: 80px;
+        width: 300px;
+    }
+
+    .color-names {
+        display: none;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
